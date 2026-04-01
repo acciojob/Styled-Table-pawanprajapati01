@@ -2,14 +2,95 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="styles.css">
+    <title>Styled Table</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f8;
+            padding: 20px;
+        }
+
+        table {
+            width: 80%;
+            margin: auto;
+            border-collapse: collapse;
+            background-color: #ffffff;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        thead {
+            background-color: #007BFF;
+            color: white;
+        }
+
+        th, td {
+            padding: 12px;
+            text-align: center;
+            border: 1px solid #ddd;
+        }
+
+        tbody tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+
+        tbody tr:hover {
+            background-color: #d6eaff;
+        }
+
+        th {
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        caption {
+            caption-side: top;
+            font-size: 24px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+    </style>
 </head>
 <body>
-    <!-- add table here -->
 
+    <table>
+        <caption>COVID-19 Statistics</caption>
         
+        <thead>
+            <tr>
+                <th>Country</th>
+                <th>Total Cases</th>
+                <th>Recovered</th>
+                <th>Deaths</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>India</td>
+                <td>45,000,000</td>
+                <td>44,500,000</td>
+                <td>530,000</td>
+            </tr>
+            <tr>
+                <td>USA</td>
+                <td>103,000,000</td>
+                <td>100,000,000</td>
+                <td>1,100,000</td>
+            </tr>
+            <tr>
+                <td>Brazil</td>
+                <td>37,000,000</td>
+                <td>36,200,000</td>
+                <td>700,000</td>
+            </tr>
+            <tr>
+                <td>UK</td>
+                <td>24,000,000</td>
+                <td>23,500,000</td>
+                <td>220,000</td>
+            </tr>
+        </tbody>
+    </table>
+
 </body>
 </html>
